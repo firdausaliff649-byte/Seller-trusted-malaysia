@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mid / Seller Trusted Malaysia</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#140024,#3b0066,#6a00ff);
+overflow:hidden;
+}
+
+.card{
+width:360px;
+padding:30px;
+border-radius:25px;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(10px);
+border:1px solid rgba(255,255,255,0.15);
+text-align:center;
+color:white;
+box-shadow:0 0 30px rgba(0,0,0,0.4);
+animation:fade 1s ease;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.logo{
+width:90px;
+height:90px;
+border-radius:50%;
+margin:auto;
+margin-bottom:20px;
+background:linear-gradient(135deg,#ff00cc,#3333ff);
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:35px;
+font-weight:bold;
+box-shadow:0 0 20px rgba(255,255,255,0.3);
+}
+
+h1{
+font-size:28px;
+margin-bottom:10px;
+}
+
+p{
+font-size:14px;
+color:#ddd;
+margin-bottom:25px;
+line-height:1.6;
+}
+
+.btn{
+display:block;
+width:100%;
+padding:14px;
+margin-top:12px;
+border:none;
+border-radius:14px;
+text-decoration:none;
+font-weight:bold;
+font-size:15px;
+transition:0.3s;
+}
+
+.whatsapp{
+background:#25D366;
+color:white;
+}
+
+.telegram{
+background:#229ED9;
+color:white;
+}
+
+.github{
+background:#111;
+color:white;
+border:1px solid rgba(255,255,255,0.2);
+}
+
+.btn:hover{
+transform:scale(1.04);
+opacity:0.9;
+}
+
+.footer{
+margin-top:20px;
+font-size:12px;
+color:#bbb;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="logo">
+M
+</div>
+
+<h1>Mid / Seller Trusted Malaysia</h1>
+
+<p>
+Trusted Seller Malaysia<br>
+Service Midman • Panel • Nokos • Design • Bot Telegram
+</p>
+
+<a class="btn whatsapp" href="https://wa.me/601121348940">
+WhatsApp Owner
+</a>
+
+<a class="btn telegram" href="https://t.me/username">
+Telegram Channel
+</a>
+
+<a class="btn github" href="#">
+Trusted Service
+</a>
+
+<div class="footer">
+© 2026 Mid Malaysia
+</div>
+
+</div>
+
+</body>
+</html>
